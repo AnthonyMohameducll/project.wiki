@@ -1,5 +1,4 @@
-# docker Documentation
-## Inleiding tot Docker:
+# Inleiding tot Docker:
 
 Docker is een platform dat het mogelijk maakt om applicaties te ontwikkelen, te testen en te implementeren in een gecontroleerde, geïsoleerde omgeving, bekend als een container. Deze containers bevatten alles wat een applicatie nodig heeft om te draaien, inclusief de benodigde code, runtime, systeemgereedschappen, systeembibliotheken en instellingen.
 
