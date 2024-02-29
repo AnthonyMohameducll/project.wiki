@@ -1,7 +1,7 @@
 # Zo download je docker
 
 ## Windows:
-Ga naar de Docker Desktop for Windows website.
+Ga naar de Docker Desktop for [Windows website](https://docs.docker.com/desktop/install/windows-install/).
 Klik op de downloadknop en volg de instructies om het installatieprogramma te downloaden.
 Dubbelklik op het gedownloade installatieprogramma om het installatieproces te starten.
 Volg de instructies op het scherm om Docker Desktop te installeren.
