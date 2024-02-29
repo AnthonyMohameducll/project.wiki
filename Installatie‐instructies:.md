@@ -24,7 +24,8 @@ Volg de installatie-instructies voor Docker Engine op de Docker-documentatiepagi
 Zorg ervoor dat je de instructies volgt voor de specifieke Ubuntu-versie die je gebruikt.
 Nadat Docker is geïnstalleerd, voeg je jezelf toe aan de docker-groep zodat je Docker-opdrachten kunt uitvoeren zonder sudo. Gebruik hiervoor het commando: sudo usermod -aG docker $USER.
 Log uit en log opnieuw in (of start een nieuwe terminalsessie) om de wijzigingen door te voeren.
-Bronnen voor hulp bij installatieproblemen:
+
+## Bronnen voor hulp bij installatieproblemen:
 Docker Community Forums: Een communityforum waar je vragen kunt stellen en hulp kunt krijgen van andere Docker-gebruikers.
 Docker Documentation: De officiële Docker-documentatie bevat gedetailleerde installatie-instructies en probleemoplossingsgidsen.
 [Stack Overflow](https://stackoverflow.com/): Een populaire vraag- en antwoordsite waar je Docker-gerelateerde vragen kunt stellen en antwoorden kunt vinden.
