@@ -15,7 +15,7 @@ Voert het standaard commando uit dat is gespecificeerd in de image (meestal gede
 
 ## commando
 `docker run [OPTIONS] IMAGE [COMMAND] [ARG...]`
-µ
+
 IMAGE: De naam van de image die gebruikt wordt om de container te starten.
 COMMAND: Optioneel. Een commando dat je wilt uitvoeren in de container.
 ARG...: Optioneel. Argumenten voor het commando.
@@ -42,19 +42,20 @@ Het docker ps commando wordt gebruikt om een lijst van actieve containers te ton
 
 ## commando
 `docker ps [OPTIONS]`
+
 Zonder opties: Dit toont alleen de actieve (lopende) containers.
 
 ## Typische Output
 De uitvoer van docker ps bevat meestal de volgende kolommen:
 
 CONTAINER ID: Unieke identifier van de container.
-> IMAGE: De Docker image waarop de container is gebaseerd.
-> COMMAND: Het commando dat in de container wordt uitgevoerd.
-> CREATED: Hoe lang geleden de container is gemaakt.
-> STATUS: De huidige status van de container (bijv. Up (tijd) of Exited (code)).
-> PORTS: De poortkoppelingen tussen de host en de container.
-> NAMES: De naam van de container.
-> Voorbeeld van standaarduitvoer:
+1. > IMAGE: De Docker image waarop de container is gebaseerd.
+1. > COMMAND: Het commando dat in de container wordt uitgevoerd.
+1. > CREATED: Hoe lang geleden de container is gemaakt.
+1. > STATUS: De huidige status van de container (bijv. Up (tijd) of Exited (code)).
+1. > PORTS: De poortkoppelingen tussen de host en de container.
+1. > NAMES: De naam van de container.
+1. > Voorbeeld van standaarduitvoer:
 
 
 et het docker ps commando kun je dus eenvoudig de status en details van je containers beheren en monitoren, wat essentieel is voor het effectief gebruik van Docker in een ontwikkel- of productiesetting.
