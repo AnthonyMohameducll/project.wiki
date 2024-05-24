@@ -60,7 +60,26 @@ CONTAINER ID: Unieke identifier van de container.
 
 et het docker ps commando kun je dus eenvoudig de status en details van je containers beheren en monitoren, wat essentieel is voor het effectief gebruik van Docker in een ontwikkel- of productiesetting.
 
+# docker images
+Het docker images commando wordt gebruikt om een lijst van alle lokaal opgeslagen Docker images weer te geven. Dit commando geeft informatie over de images die op het lokale systeem beschikbaar zijn, zoals de repository naam, tags, image ID, en grootte.
 
+## commando
+
+`docker images [OPTIONS] [REPOSITORY[:TAG]]`
+
+Zonder opties: Dit toont alle lokaal beschikbare images.
+
+
+## Typische Output
+De uitvoer van docker images bevat meestal de volgende kolommen:
+
+* > REPOSITORY: De naam van de repository waarin de image is opgeslagen.
+* > TAG: De tag van de image (meestal een versie nummer zoals latest).
+* > IMAGE ID: Unieke identifier van de image.
+* > CREATED: Hoe lang geleden de image is gemaakt.
+* > SIZE: De grootte van de image.
+
+Met het docker images commando kun je eenvoudig zien welke images lokaal beschikbaar zijn, inclusief details zoals hun grootte en hoe lang geleden ze zijn gemaakt. Dit is essentieel voor het beheren van je Docker omgeving en het efficiënt gebruiken van opslagruimte door overtollige images te identificeren en te verwijderen.
 
 
 
