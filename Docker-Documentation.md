@@ -3,6 +3,7 @@
 Docker is een platform dat het mogelijk maakt om applicaties te ontwikkelen, te testen en te implementeren in een gecontroleerde, geïsoleerde omgeving, bekend als een container. Deze containers bevatten alles wat een applicatie nodig heeft om te draaien, inclusief de benodigde code, runtime, systeemgereedschappen, systeembibliotheken en instellingen.
 
 [Instructies om te downloaden](https://github.com/AnthonyMohameducll/project/wiki/Installatie%E2%80%90instructies:)
+[commando's](https://github.com/AnthonyMohameducll/project/wiki/important-commando's)
 ## Waarom Docker wordt gebruikt:
 
 ### Eenvoudige distributie: 
