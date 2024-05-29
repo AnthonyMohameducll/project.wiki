@@ -8,7 +8,7 @@ db.<collection>.find()
 Well, in order to read data, we must first query the database. Querying is the process by which we request data from the database. The most common way to query data in MongoDB is to use the .find() method.
 includes
 db.auto_makers.find({ country: "Japan" });
-´´{
+`{
   maker: "Honda",
   country: "Japan",
   models: [
@@ -28,6 +28,6 @@ db.auto_makers.find({ country: "Japan" });
     …
   ]
 }
-´´´
+´
 
  admin, config, and local
