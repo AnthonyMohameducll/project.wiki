@@ -9,26 +9,26 @@ Well, in order to read data, we must first query the database. Querying is the p
 includes
 db.auto_makers.find({ country: "Japan" });
 
-`{
-  maker: "Honda",
-  country: "Japan",
-  models: [
-    { name: "Accord" },
-    { name: "Civic" },
-    { name: "Pilot },
-    …
-  ]
-},`
+> `{
+>   maker: "Honda",
+>   country: "Japan",
+>   models: [
+>     { name: "Accord" },
+>     { name: "Civic" },
+>     { name: "Pilot },
+>     …
+>   ]
+> },`
 
-`{
-  maker: "Toyota",
-  country: "Japan",
-  models: [
-    { name: "4Runner" },
-    { name: "Corolla" },
-    { name: "Rav4" },
-    …
-  ]
-}`
+> `{
+>   maker: "Toyota",
+>   country: "Japan",
+>   models: [
+>     { name: "4Runner" },
+>     { name: "Corolla" },
+>     { name: "Rav4" },
+>     …
+>   ]
+> }`
 
  admin, config, and local
