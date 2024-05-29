@@ -18,8 +18,8 @@ db.auto_makers.find({ country: "Japan" });
     { name: "Pilot },
     …
   ]
-},
-{
+},`
+`{
   maker: "Toyota",
   country: "Japan",
   models: [
