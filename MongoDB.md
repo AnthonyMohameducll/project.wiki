@@ -19,6 +19,7 @@ db.auto_makers.find({ country: "Japan" });
     …
   ]
 },`
+
 `{
   maker: "Toyota",
   country: "Japan",
