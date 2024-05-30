@@ -37,11 +37,13 @@ db.listingsAndReviews.find({borough: "Brooklyn"})
 Documenten waar de borough "Brooklyn" en de cuisine "Caribbean" is:
 javascript
 Code kopiëren
-db.listingsAndReviews.find({borough: "Brooklyn", cuisine: "Caribbean"})
+
+`db.listingsAndReviews.find({borough: "Brooklyn", cuisine: "Caribbean"})`
 Documenten met de postcode "11231":
 javascript
 Code kopiëren
-db.listingsAndReviews.find({zipcode: "11231"})
+
+`db.listingsAndReviews.find({zipcode: "11231"})`
 Documenten met Ingebedde Velden Vinden
 
 Documenten waar de postcode van het adres "11231" is:
@@ -53,13 +55,13 @@ Documenten Vinden met een ID Groter dan een Specifieke Waarde
 Documenten waar de restaurant_id groter is dan "50000000":
 javascript
 Code kopiëren
-db.listingsAndReviews.find({restaurant_id: { $gt: "50000000" }})
+`db.listingsAndReviews.find({restaurant_id: { $gt: "50000000" }})`
 Documenten Vinden die een Specifieke Letter Bevatten
 
 Documenten waar de straat van het adres de letter "C" bevat:
 javascript
 Code kopiëren
-db.listingsAndReviews.find({ "address.street": { $lte: "C" }})
+`db.listingsAndReviews.find({ "address.street": { $lte: "C" }})`
 Documenten Sorteren
 
 Documenten waar de cuisine "Spanish" is, gesorteerd op naam in oplopende volgorde:
