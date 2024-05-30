@@ -1,8 +1,29 @@
-# MongoDB Documentatie
-Deze documentatie is gebaseerd op de cursus die ik heb gevolgd bij Codecademy over MongoDB.
+# inleiding
+## Wat is NoSQL?
+NoSQL is een term die een breed scala aan databases beschrijft die zijn ontworpen om verschillende gegevensmodellen te ondersteunen dan de traditionele relationele databases (RDBMS). NoSQL-databases zijn meestal schema-vrij, flexibel en ontworpen om schaalbaarheid en hoge prestaties te bieden bij het omgaan met grote hoeveelheden gestructureerde, semi-gestructureerde en ongestructureerde gegevens. Enkele kenmerken van NoSQL-databases zijn:
 
-## Starten
-MongoDB Shell, ook bekend als mongosh, is een interactieve JavaScript-shell voor MongoDB. Het biedt een commandoregelinterface om met MongoDB-instanties te communiceren. Om mongosh te gebruiken, volg je de volgende stappen:
+Flexibele Schema's: Geen vooraf gedefinieerde schema's, waardoor ontwikkelaars dynamisch gegevensmodellen kunnen aanpassen zonder downtime.
+Horizontale Schaling: Eenvoudig schaalbaar over meerdere servers.
+Hoge Prestaties: Geoptimaliseerd voor lees- en schrijfbewerkingen met lage latentie.
+Gevarieerde Gegevensmodellen: Ondersteuning voor documentgeoriënteerde, kolomgebaseerde, grafgeoriënteerde en sleutel-waarde (key-value) opslag.
+
+## Wat is MongoDB?
+MongoDB is een populaire open-source NoSQL-database die zich richt op het documentgeoriënteerde gegevensmodel. Het werd oorspronkelijk ontwikkeld door 10gen (nu MongoDB Inc.) en werd voor het eerst uitgebracht in 2009. MongoDB maakt gebruik van een JSON-achtige formaat genaamd BSON (Binary JSON) voor de opslag en uitwisseling van gegevens.
+
+### Belangrijkste Kenmerken van MongoDB:
+
+Documentgeoriënteerd: Gegevens worden opgeslagen in flexibele, JSON-achtige documenten, wat betekent dat de structuur van gegevens in een enkel document kan variëren.
+Horizontale Schaling: Ondersteunt sharding, een methode om gegevens te verdelen over meerdere machines om schaalbaarheid en prestaties te verbeteren.
+Rijke Querytaal: Biedt een krachtige query- en aggregatietaal waarmee complexe gegevensmanipulatie mogelijk is.
+Indexering: Ondersteunt diverse indexeringstechnieken voor snellere zoekopdrachten.
+Replika Sets: Zorgt voor hoge beschikbaarheid en failover door middel van automatische replicatie van gegevens over meerdere servers.
+Toepassingen van MongoDB en NoSQL
+NoSQL-databases zoals MongoDB worden vaak gebruikt in situaties waar traditionele relationele databases niet optimaal zijn, zoals:
+
+Big Data en Real-time Analytics: Voor het verwerken van grote hoeveelheden gegevens in real-time, zoals klikstreams, sensorgegevens en logbestanden.
+Content Management Systemen: Voor het beheren van ongestructureerde en semi-gestructureerde inhoud zoals artikelen, blogposts en multimedia-inhoud.
+Mobiele en Webapplicaties: Voor het leveren van dynamische en gepersonaliseerde gebruikerservaringen die snel moeten reageren op gebruikersinteracties.
+Internet of Things (IoT): Voor het verzamelen, opslaan en analyseren van gegevens afkomstig van verbonden apparaten.
 
 ## Installeer MongoDB: 
 Download en installeer MongoDB vanaf de [officiële MongoDB-website](https://www.mongodb.com/try/download/community).
