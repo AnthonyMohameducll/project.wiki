@@ -4,7 +4,8 @@ en Content Management Systeem (CMS) is een softwaretoepassing die het mogelijk m
 ## Hier zijn enkele kernaspecten van een CMS:
 
 ### Belangrijkste Kenmerken
-Gebruiksvriendelijke Interface: De meeste CMS'en bieden een intuïtieve gebruikersinterface waarmee gebruikers eenvoudig inhoud kunnen creëren en bewerken zonder dat ze kennis van codering nodig hebben. Dit omvat vaak WYSIWYG-editors (What You See Is What You Get).
+Gebruiksvriendelijke Interface: De meeste CMS'en bi
+eden een intuïtieve gebruikersinterface waarmee gebruikers eenvoudig inhoud kunnen creëren en bewerken zonder dat ze kennis van codering nodig hebben. Dit omvat vaak WYSIWYG-editors (What You See Is What You Get).
 
 Contentbeheer: Een CMS stelt gebruikers in staat om content te organiseren en te structureren. Dit omvat het beheren van pagina's, blogposts, mediabestanden en andere vormen van content.
 
@@ -31,4 +32,8 @@ Prestaties: Sommige CMS'en kunnen traag worden als ze niet goed worden beheerd o
 Aanpassingslimieten: Hoewel thema's en plugins veel mogelijkheden bieden, kunnen sommige gebruikers beperkingen ondervinden bij het aanpassen van hun site precies naar hun wens.
 Samengevat biedt een CMS een toegankelijke en flexibele manier om digitale content te beheren, wat het een waardevolle tool maakt voor een breed scala aan gebruikers, van individuele bloggers tot grote bedrijven.
 
-opstart instructies
+## opstart instructies
+
+## drupal
+![Screenshot 2024-05-30 125203](https://github.com/AnthonyMohameducll/project/assets/113981169/2df99fd9-13db-4793-a3f3-55036174414d)
+
