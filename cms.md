@@ -33,15 +33,20 @@ Aanpassingslimieten: Hoewel thema's en plugins veel mogelijkheden bieden, kunnen
 Samengevat biedt een CMS een toegankelijke en flexibele manier om digitale content te beheren, wat het een waardevolle tool maakt voor een breed scala aan gebruikers, van individuele bloggers tot grote bedrijven.
 
 ## opstart instructies voor drubal
-1 maaak een dirtory aan
+1 maaak een dirtory aan.
+
 `mkdir my-drupal-site`
+
 2 vervolgens maak een docker compose file aan voeg u commands in 
 
 `docker-compose.yml`
-<img src="https://github.com/AnthonyMohameducll/project/assets/113981169/6b299894-7522-4707-8452-d04daa9393b5" width=50% height=50%>
+> <img src="https://github.com/AnthonyMohameducll/project/assets/113981169/6b299894-7522-4707-8452-d04daa9393b5" width=50% height=50%>
 
 
 
 ## drupal
+waarom heb ik gekozen eerst en vooral ik heb al ervaring met drupal en ik vond het zeeer ahandig om mee te werken
+
+
 ![Screenshot 2024-05-30 125203](https://github.com/AnthonyMohameducll/project/assets/113981169/2df99fd9-13db-4793-a3f3-55036174414d)
 
