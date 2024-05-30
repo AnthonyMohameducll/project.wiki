@@ -17,14 +17,16 @@ Containers delen de kernel van het hostbesturingssysteem en gebruiken daardoor m
 
 ## Belangrijkste concepten van Docker:
 
-### Containers: 
+#Containers: 
 Containers zijn geïsoleerde, uitvoerbare eenheden waarin een applicatie en zijn afhankelijkheden worden uitgevoerd. Ze bieden een gestandaardiseerde en consistente omgeving voor het draaien van applicaties, ongeacht de onderliggende infrastructuur.
 
-### Images: 
+#Images: 
 Een image is een alleen-lezen sjabloon met instructies voor het maken van een Docker-container. Het bevat alle benodigde bestanden, configuraties en dependencies voor het uitvoeren van een applicatie. Images vormen de basis voor het maken van containers.
 
-### Dockerfile: 
+# Dockerfile: 
 Een Dockerfile is een tekstbestand dat de instructies bevat voor het bouwen van een Docker-image. Het definieert de configuratie van de omgeving en de stappen die nodig zijn om de gewenste applicatie-image te maken.
+
+extra uitleg 
 
 ### Docker Hub: 
 Docker Hub is een publiek register waar Docker-images kunnen worden gedeeld, opgeslagen en gedownload. Het bevat een breed scala aan officiële en door de gemeenschap onderhouden images, waardoor het gemakkelijk is om te beginnen met het bouwen van applicaties met behulp van bestaande resources.
