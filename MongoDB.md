@@ -26,10 +26,78 @@ Mobiele en Webapplicaties: Voor het leveren van dynamische en gepersonaliseerde 
 Internet of Things (IoT): Voor het verzamelen, opslaan en analyseren van gegevens afkomstig van verbonden apparaten.
 
 ## Installeer MongoDB: 
-Download en installeer MongoDB vanaf de [officiële MongoDB-website](https://www.mongodb.com/try/download/community).
-Start de MongoDB-server: Voer het mongod-commando uit in je terminal om de MongoDB-server te starten.
-Open MongoDB Shell: Open een nieuwe terminalvenster en typ mongosh om de MongoDB Shell te starten.
+Het opzetten van een MongoDB-database via Docker Compose kan inderdaad eenvoudig worden gedaan. Hier is een stapsgewijs plan om dit te bereiken:
 
+### Stap 1: Installeren van Docker en Docker Compose
+Voordat je begint, zorg ervoor dat Docker en Docker Compose geïnstalleerd zijn op je systeem. Je kunt de installatie-instructies vinden op de officiële websites van Docker en Docker Compose.
+
+### Stap 2: Maak een projectdirectory
+Maak een nieuwe directory voor je project waarin je de Docker Compose configuratiebestanden zult plaatsen.
+
+
+mkdir my-mongo-project
+cd my-mongo-project
+Stap 3: Maak een docker-compose.yml bestand
+In je projectdirectory, maak een bestand genaamd docker-compose.yml en open dit in je favoriete teksteditor. Voeg de volgende configuratie toe:
+
+yaml
+
+version: '3.8'
+services:
+  mongo:
+    image: mongo:latest
+    container_name: mongodb
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: example
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
+Uitleg van de docker-compose.yml:
+version: Specificeert de versie van de Docker Compose.
+services: Definieert de services die Docker Compose zal opzetten.
+mongo: De naam van de service.
+image: De Docker image die gebruikt zal worden (in dit geval de laatste MongoDB image).
+container_name: De naam van de container.
+ports: Forward de poort 27017 van de container naar de host.
+environment: Omgevingsvariabelen voor de MongoDB-initialisatie, zoals de root gebruikersnaam en wachtwoord.
+volumes: Mount een volume om de data persistent te houden.
+volumes: Definieert een named volume om de data op te slaan buiten de container.
+Stap 4: Start de MongoDB-service
+Om de MongoDB-service te starten, gebruik je het volgende commando in je projectdirectory:
+
+
+
+docker-compose up -d
+Het -d flag zorgt ervoor dat de containers in de achtergrond draaien.
+
+### Stap 5: Verifieer dat de MongoDB-service draait
+Je kunt controleren of de MongoDB-container draait met het volgende commando:
+
+
+docker ps
+Je zou een lijst moeten zien met draaiende containers, waaronder de MongoDB-container.
+
+### Stap 6: Verbinden met MongoDB
+Nu kun je verbinden met je MongoDB-database. Dit kan vanuit een applicatie of met een tool zoals mongo shell, MongoDB Compass of een andere MongoDB client.
+
+Gebruik bijvoorbeeld mongo shell:
+
+
+mongo --host localhost --port 27017 -u root -p example
+Optioneel: Stoppen en verwijderen van de MongoDB-container
+Om de MongoDB-container te stoppen, gebruik je:
+
+
+docker-compose down
+Dit stopt de container en verwijdert deze, maar de data zal bewaard blijven in het mongo-data volume.
+
+### Conclusie
+Met deze stappen heb je een MongoDB-database opgezet via Docker Compose. Deze setup maakt het eenvoudig om MongoDB-containers te beheren en biedt een flexibele en herhaalbare manier om een database-omgeving te creëren.
 
 # belangrijke commando's
 Databases Weergeven
@@ -49,12 +117,12 @@ Om gegevens uit een MongoDB-collectie te lezen, moet je de database opvragen. De
 ### Documeten met Specifieke Criteria Vinden
 
 Documenten waar de borough "Brooklyn" is:
-javascript
-Code kopiëren
+
+
 db.listingsAndReviews.find({borough: "Brooklyn"})
 Documenten waar de borough "Brooklyn" en de cuisine "Caribbean" is:
-javascript
-Code kopiëren
+
+
 
 `db.listingsAndReviews.find({borough: "Brooklyn", cuisine: "Caribbean"})`
 Documenten met de postcode "11231":
