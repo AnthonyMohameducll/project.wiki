@@ -1,21 +1,25 @@
-# Inleiding tot Docker:
+Introductie voor Docker:
 
-Docker is een platform dat het mogelijk maakt om applicaties te ontwikkelen, te testen en te implementeren in een gecontroleerde, geïsoleerde omgeving, bekend als een container. Deze containers bevatten alles wat een applicatie nodig heeft om te draaien, inclusief de benodigde code, runtime, systeemgereedschappen, systeembibliotheken en instellingen.
+Docker is een platform waarmee het mogelijk is om applicaties te ontwikkelen, testen en te implementeren in een gecontroleerde geïsoleerde ruimte die bekend staat als container. De bevat alle benodigde code, run-time, systeemtools, systeembibliotheken en instellingen die de applicatie nodig heeft om te draaien.
 
-[Instructies om te downloaden](https://github.com/AnthonyMohameducll/project/wiki/Installatie%E2%80%90instructies:)
-[commando's](https://github.com/AnthonyMohameducll/project/wiki/important-commando's)
-## Waarom Docker wordt gebruikt:
+[instructies voor download] (https://github.com/AnthonyMohameducll/project/wiki/Installatie%E2%80%90instructies:)
 
-### Eenvoudige distributie: 
-Docker vereenvoudigt het proces van het verpakken van een applicatie en al zijn afhankelijkheden in een gestandaardiseerde eenheid, die overal kan worden uitgevoerd waar Docker is geïnstalleerd.
+commando’s
 
-### Consistente omgevingen: 
-Met Docker kunnen ontwikkelaars, testers en systeembeheerders consistente ontwikkelings-, test- en productieomgevingen creëren, wat helpt bij het voorkomen van problemen veroorzaakt door inconsistente omgevingsconfiguraties.
+Waarom Docker wordt gebruikt:
+Eenvoudige distributie:
 
-### Efficiënt resourcegebruik: 
-Containers delen de kernel van het hostbesturingssysteem en gebruiken daardoor minder systeembronnen dan traditionele virtuele machines.
+Docker vereenvoudigt het proces van verpakken van een toepassing samen met al zijn afhankelijkheden in standaardiseert eenheid waar elke plaats kan draaien zolang Docker is er op geïnstalleerd.
 
-## Belangrijkste concepten van Docker:
+Consistente omgevingen:
+
+Docker stelt ontwikkelaars, testers en beheerders in staat om consistente ontwikkelings-, test- en productieomgevingen te bouwen die helpen bij het voorkomen van problemen veroorzaakt door inconsistente configuraties van de omgeving.
+
+Efficiënt gebruik van hulpmiddelen:
+
+Containers delen de kernel van het hostbesturingssysteem en gebruiken minder computerbronnen dan traditionele virtuele machines.
+
+Belangrijkste concepten van Docker:
 
 #Containers: 
 Containers zijn geïsoleerde, uitvoerbare eenheden waarin een applicatie en zijn afhankelijkheden worden uitgevoerd. Ze bieden een gestandaardiseerde en consistente omgeving voor het draaien van applicaties, ongeacht de onderliggende infrastructuur.
