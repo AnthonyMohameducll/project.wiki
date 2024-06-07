@@ -81,7 +81,7 @@ De uitvoer van docker images bevat meestal de volgende kolommen:
 
 Met het docker images commando kun je eenvoudig zien welke images lokaal beschikbaar zijn, inclusief details zoals hun grootte en hoe lang geleden ze zijn gemaakt. Dit is essentieel voor het beheren van je Docker omgeving en het efficiënt gebruiken van opslagruimte door overtollige images te identificeren en te verwijderen.
 
-
+compose  en  extra fotos
 
 
 
