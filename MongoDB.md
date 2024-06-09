@@ -27,13 +27,14 @@ MongoDB is een populaire open-source NoSQL-database die zich richt op het docume
 
 * **Replika Sets:** Zorgt voor hoge beschikbaarheid en failover door middel van automatische replicatie van gegevens over meerdere servers.
 
-* ## Toepassingen van MongoDB en NoSQL
-NoSQL-databases zoals MongoDB worden vaak gebruikt in situaties waar traditionele relationele databases niet optimaal zijn, zoals:
+## Toepassingen van MongoDB en NoSQL
 
-Big Data en Real-time Analytics: Voor het verwerken van grote hoeveelheden gegevens in real-time, zoals klikstreams, sensorgegevens en logbestanden.
-Content Management Systemen: Voor het beheren van ongestructureerde en semi-gestructureerde inhoud zoals artikelen, blogposts en multimedia-inhoud.
-Mobiele en Webapplicaties: Voor het leveren van dynamische en gepersonaliseerde gebruikerservaringen die snel moeten reageren op gebruikersinteracties.
-Internet of Things (IoT): Voor het verzamelen, opslaan en analyseren van gegevens afkomstig van verbonden apparaten.
+### NoSQL-databases zoals MongoDB worden vaak gebruikt in situaties waar traditionele relationele databases niet optimaal zijn, zoals:
+
+* Big Data en Real-time Analytics: Voor het verwerken van grote hoeveelheden gegevens in real-time, zoals klikstreams, sensorgegevens en logbestanden.
+* Content Management Systemen: Voor het beheren van ongestructureerde en semi-gestructureerde inhoud zoals artikelen, blogposts en multimedia-inhoud.
+* Mobiele en Webapplicaties: Voor het leveren van dynamische en gepersonaliseerde gebruikerservaringen die snel moeten reageren op gebruikersinteracties.
+* Internet of Things (IoT): Voor het verzamelen, opslaan en analyseren van gegevens afkomstig van verbonden apparaten.
 
 ## Installeer MongoDB: 
 Het opzetten van een MongoDB-database via Docker Compose kan inderdaad eenvoudig worden gedaan. Hier is een stapsgewijs plan om dit te bereiken:
@@ -54,26 +55,37 @@ In je projectdirectory, maak een bestand genaamd docker-compose.yml en open dit 
 
 ![Screenshot 2024-06-09 184733](https://github.com/AnthonyMohameducll/project/assets/113981169/604b2205-863b-40c6-801f-bad85b9ba8bd)
 
-volumes:
-  mongo-data:
-Uitleg van de docker-compose.yml:
+
+**Uitleg van de docker-compose.yml:**
+
 version: Specificeert de versie van de Docker Compose.
+
 services: Definieert de services die Docker Compose zal opzetten.
+
 mongo: De naam van de service.
+
 image: De Docker image die gebruikt zal worden (in dit geval de laatste MongoDB image).
+
 container_name: De naam van de container.
+
 ports: Forward de poort 27017 van de container naar de host.
+
 environment: Omgevingsvariabelen voor de MongoDB-initialisatie, zoals de root gebruikersnaam en wachtwoord.
+
 volumes: Mount een volume om de data persistent te houden.
+
 volumes: Definieert een named volume om de data op te slaan buiten de container.
+
 
 Stap 4: Start de MongoDB-service
 Om de MongoDB-service te starten, gebruik je het volgende commando in je projectdirectory:
 
 
 
-docker-compose up -d
+`docker-compose up -d`
+
 Het -d flag zorgt ervoor dat de containers in de achtergrond draaien.
+
 ![Screenshot 2024-06-09 184912](https://github.com/AnthonyMohameducll/project/assets/113981169/8dc9f154-b0c3-4f5b-b149-b4ced91d1615)
 
 
@@ -82,18 +94,24 @@ Je kunt controleren of de MongoDB-container draait met het volgende commando:
 
 
 
-docker ps
+`docker ps`
+
 Je zou een lijst moeten zien met draaiende containers, waaronder de MongoDB-container.
+
 ![Screenshot 2024-06-09 184944](https://github.com/AnthonyMohameducll/project/assets/113981169/87190e55-f96b-490a-994f-f8a60a7844e1)
+
 ### Stap 6: Verbinden met MongoDB
 Nu kun je verbinden met je MongoDB-database. Dit kan vanuit een applicatie of met een tool zoals mongo shell, MongoDB Compass of een andere MongoDB client.
 
 Gebruik bijvoorbeeld mongo shell:
 
 
-mongo --host localhost --port 27017 -u root -p example
+`mongo --host localhost --port 27017 -u root -p example`
+
 Optioneel: Stoppen en verwijderen van de MongoDB-container
 Om de MongoDB-container te stoppen, gebruik je:
+
+`docker compose down`
 
 
 ### Conclusie
