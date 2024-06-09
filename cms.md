@@ -32,8 +32,8 @@ eden een intuïtieve gebruikersinterface waarmee gebruikers eenvoudig inhoud kun
 * Aanpassingslimieten: Hoewel thema's en plugins veel mogelijkheden bieden, kunnen sommige gebruikers beperkingen ondervinden bij het aanpassen van hun site precies naar hun wens.
 Samengevat biedt een CMS een toegankelijke en flexibele manier om digitale content te beheren, wat het een waardevolle tool maakt voor een breed scala aan gebruikers, van individuele bloggers tot grote bedrijven.
 
-Stappenplan voor het opzetten van een WordPress en MySQL-applicatie met Docker Compose
-Hier is een gedetailleerd stappenplan op basis van de screenshots die je hebt verstrekt.
+# Stappenplan voor het opzetten van een WordPress en MySQL-applicatie met Docker Compose
+
 
 Stap 1: Maak een docker-compose.yml bestand
 Maak een nieuw bestand genaamd docker-compose.yml met de volgende inhoud:
@@ -41,9 +41,8 @@ Maak een nieuw bestand genaamd docker-compose.yml met de volgende inhoud:
 ![Screenshot 2024-06-09 181430](https://github.com/AnthonyMohameducll/project/assets/113981169/f64868bf-7527-4c91-b2ba-c926d2ca2105)
 ![Screenshot 2024-06-09 181443](https://github.com/AnthonyMohameducll/project/assets/113981169/d4fc34c7-ee07-40cf-8675-63b7df073591)
 ![Screenshot 2024-06-09 181459](https://github.com/AnthonyMohameducll/project/assets/113981169/29cfb1e9-ec3a-48c6-8c01-cb8af7dc6d3e)
-![Screenshot 2024-06-09 181857](https://github.com/AnthonyMohameducll/project/assets/113981169/19e1de4d-6b5c-4181-b91a-8c62289ac220)
+
 ![Screenshot 2024-06-09 181908](https://github.com/AnthonyMohameducll/project/assets/113981169/a668fd9b-7977-4328-9f18-79f7b10f69fa)
-![Screenshot 2024-06-09 170327](https://github.com/AnthonyMohameducll/project/assets/113981169/138182a7-b0c4-4197-a117-5e032cd48a83)
 ![Screenshot 2024-06-09 180910](https://github.com/AnthonyMohameducll/project/assets/113981169/8780141c-47c1-46f5-9caf-0f168ce5fb5b)
 
 
