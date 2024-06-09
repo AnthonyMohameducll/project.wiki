@@ -37,18 +37,12 @@ Samengevat biedt een CMS een toegankelijke en flexibele manier om digitale conte
 
 Stap 1: Maak een docker-compose.yml bestand
 Maak een nieuw bestand genaamd docker-compose.yml met de volgende inhoud:
-![Screenshot 2024-06-09 181308](https://github.com/AnthonyMohameducll/project/assets/113981169/9030a7bf-2b2f-4ab2-ab07-d7dd7c8da371)
-![Screenshot 2024-06-09 181430](https://github.com/AnthonyMohameducll/project/assets/113981169/f64868bf-7527-4c91-b2ba-c926d2ca2105)
-![Screenshot 2024-06-09 181443](https://github.com/AnthonyMohameducll/project/assets/113981169/d4fc34c7-ee07-40cf-8675-63b7df073591)
-![Screenshot 2024-06-09 181459](https://github.com/AnthonyMohameducll/project/assets/113981169/29cfb1e9-ec3a-48c6-8c01-cb8af7dc6d3e)
-
-![Screenshot 2024-06-09 181908](https://github.com/AnthonyMohameducll/project/assets/113981169/a668fd9b-7977-4328-9f18-79f7b10f69fa)
-![Screenshot 2024-06-09 180910](https://github.com/AnthonyMohameducll/project/assets/113981169/8780141c-47c1-46f5-9caf-0f168ce5fb5b)
-
-
 ![Screenshot 2024-06-09 180611](https://github.com/AnthonyMohameducll/project/assets/113981169/fc64df79-6593-487d-8d01-b3d1154c3ade)
+
+
 `docker-compose up -d`
 Dit zal de benodigde images downloaden, de containers maken en ze in de achtergrond starten.
+![Screenshot 2024-06-09 180910](https://github.com/AnthonyMohameducll/project/assets/113981169/8780141c-47c1-46f5-9caf-0f168ce5fb5b)
 
 
 Stap 3: Controleer de status van de containers
@@ -56,8 +50,11 @@ Gebruik het commando docker-compose ps om te controleren of de containers correc
 
 Stap 4: Open je browser en navigeer naar WordPress
 Ga naar http://localhost:8080 in je webbrowser. Je zou de WordPress-installatiepagina moeten zien waar je de taal kunt selecteren.
-
-
+![Screenshot 2024-06-09 181308](https://github.com/AnthonyMohameducll/project/assets/113981169/9030a7bf-2b2f-4ab2-ab07-d7dd7c8da371)
+![Screenshot 2024-06-09 181430](https://github.com/AnthonyMohameducll/project/assets/113981169/f64868bf-7527-4c91-b2ba-c926d2ca2105)
+![Screenshot 2024-06-09 181443](https://github.com/AnthonyMohameducll/project/assets/113981169/d4fc34c7-ee07-40cf-8675-63b7df073591)
+![Screenshot 2024-06-09 181459](https://github.com/AnthonyMohameducll/project/assets/113981169/29cfb1e9-ec3a-48c6-8c01-cb8af7dc6d3e)
+![Screenshot 2024-06-09 181908](https://github.com/AnthonyMohameducll/project/assets/113981169/a668fd9b-7977-4328-9f18-79f7b10f69fa)
 Stap 5: Voltooi de WordPress installatie
 Volg de instructies op de WordPress-installatiepagina. Voer de volgende informatie in:
 
