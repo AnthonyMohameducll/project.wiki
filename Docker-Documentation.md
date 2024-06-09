@@ -20,73 +20,9 @@ Welcome to the Docker documentation! This guide will help you understand the fun
 
 ## Installation Instructions
 ### Docker Installation
-To install Docker on your system, follow these steps:
+To install Docker on your system, got to:
+[instalation](https://github.com/AnthonyMohameducll/project/wiki/Installatie%E2%80%90instructies:)
 
-**For Windows:**
-
-1. Download Docker Desktop for Windows from Docker's official website.
-2. Run the installer and follow the installation instructions.
-3. After installation, Docker will start automatically.
-
-**For macOS:**
-
-Download Docker Desktop for Mac from Docker's official website.
-Open the downloaded .dmg file and drag the Docker icon to the Applications folder.
-Launch Docker from the Applications folder.
-
-**For Linux:**
-
-1. Update your existing list of packages:
-
-`sudo apt-get update`
-
-2. Install Docker using the following commands:
-
-
-
-`sudo apt-get install \
-    apt-transport-https \
-    ca-certificates \`
-    curl \
-    gnupg-agent \
-    software-properties-common`
-
-3. Add Docker’s official GPG key:
-
-
-`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
-
-4. Set up the stable repository:
-
-`sudo add-apt-repository \
-   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-   $(lsb_release -cs) \
-   stable"`
-
-5. Install Docker CE:
-
-bash
-Code kopiëren
-sudo apt-get update
-sudo apt-get install docker-ce docker-ce-cli containerd.io
-Verify that Docker is installed correctly by running:
-
-bash
-Code kopiëren
-sudo docker run hello-world
-Docker Compose Installation
-1. Download the current stable release of Docker Compose:
-
-
-`sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
-2. Apply executable permissions to the binary:
-
-`sudo chmod +x /usr/local/bin/docker-compose`
-
-Verify that Docker Compose is installed correctly by checking the version:
-
-
-`docker-compose --version`
 ## Key Concepts
 ### Dockerfile
 A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image. Using a Dockerfile is the best way to create a Docker image.
