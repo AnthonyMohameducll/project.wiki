@@ -13,7 +13,7 @@ eden een intuïtieve gebruikersinterface waarmee gebruikers eenvoudig inhoud kun
 
 * **Extensies en Plugins:** Veel CMS'en bieden extensies of plugins die extra functionaliteiten toevoegen, zoals SEO-tools, e-commerce mogelijkheden, en integraties met sociale media.
 
-* ** Gebruikersbeheer:** Een CMS maakt het mogelijk om verschillende gebruikersrollen en -rechten te definiëren. Dit betekent dat verschillende gebruikers verschillende niveaus van toegang en bewerkingsmogelijkheden kunnen hebben.
+* **Gebruikersbeheer:** Een CMS maakt het mogelijk om verschillende gebruikersrollen en -rechten te definiëren. Dit betekent dat verschillende gebruikers verschillende niveaus van toegang en bewerkingsmogelijkheden kunnen hebben.
 
 ## Voorbeelden van Populaire CMS'en
 **WordPress:** Het meest gebruikte CMS ter wereld, bekend om zijn flexibiliteit en uitgebreide ecosysteem van plugins en thema's. WordPress kan worden gebruikt voor alles van eenvoudige blogs tot complexe websites.
