@@ -1,46 +1,172 @@
-Introductie voor Docker:
+# Docker Documentation
+Welcome to the Docker documentation! This guide will help you understand the fundamental concepts of Docker, provide installation instructions, and explain key Docker commands. Docker is a platform designed to make it easier to create, deploy, and run applications by using containers.
 
-Docker is een platform waarmee het mogelijk is om applicaties te ontwikkelen, testen en te implementeren in een gecontroleerde geïsoleerde ruimte die bekend staat als container. De bevat alle benodigde code, run-time, systeemtools, systeembibliotheken en instellingen die de applicatie nodig heeft om te draaien.
+## Table of Contents
+1. [Installation Instructions](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#installation-instructions)
+2. [Key Concepts](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#key-concepts)
+* [Dockerfile](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#dockerfile)
+* [Docker Image](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-image)
+* [Docker Container](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-container)
+* [Docker Compose](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-compose)
+3. [Important Commands](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#important-commands)
+* [docker build](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-build)
+* [docker run](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-run)
+* [docker ps](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-ps)
+* [docker stop](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-stop)
+* [docker rm](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-rm)
+* [docker rmi](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-rmi)
+* [docker-compose up](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-compose-up)
+* [docker-compose down](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#docker-compose-down)
 
-[instructies voor download] (https://github.com/AnthonyMohameducll/project/wiki/Installatie%E2%80%90instructies:)
+## Installation Instructions
+### Docker Installation
+To install Docker on your system, follow these steps:
 
-commando’s
+**For Windows:**
 
-Waarom Docker wordt gebruikt:
-Eenvoudige distributie:
+1. Download Docker Desktop for Windows from Docker's official website.
+2. Run the installer and follow the installation instructions.
+3. After installation, Docker will start automatically.
 
-Docker vereenvoudigt het proces van verpakken van een toepassing samen met al zijn afhankelijkheden in standaardiseert eenheid waar elke plaats kan draaien zolang Docker is er op geïnstalleerd.
+**For macOS:**
 
-Consistente omgevingen:
+Download Docker Desktop for Mac from Docker's official website.
+Open the downloaded .dmg file and drag the Docker icon to the Applications folder.
+Launch Docker from the Applications folder.
 
-Docker stelt ontwikkelaars, testers en beheerders in staat om consistente ontwikkelings-, test- en productieomgevingen te bouwen die helpen bij het voorkomen van problemen veroorzaakt door inconsistente configuraties van de omgeving.
+**For Linux:**
 
-Efficiënt gebruik van hulpmiddelen:
+1. Update your existing list of packages:
 
-Containers delen de kernel van het hostbesturingssysteem en gebruiken minder computerbronnen dan traditionele virtuele machines.
+`sudo apt-get update`
 
-Belangrijkste concepten van Docker:
-
-#Containers: 
-Containers zijn geïsoleerde, uitvoerbare eenheden waarin een applicatie en zijn afhankelijkheden worden uitgevoerd. Ze bieden een gestandaardiseerde en consistente omgeving voor het draaien van applicaties, ongeacht de onderliggende infrastructuur.
-
-#Images: 
-Een image is een alleen-lezen sjabloon met instructies voor het maken van een Docker-container. Het bevat alle benodigde bestanden, configuraties en dependencies voor het uitvoeren van een applicatie. Images vormen de basis voor het maken van containers.
-
-# Dockerfile: 
-Een Dockerfile is een tekstbestand dat de instructies bevat voor het bouwen van een Docker-image. Het definieert de configuratie van de omgeving en de stappen die nodig zijn om de gewenste applicatie-image te maken.
-
-extra uitleg 
-
-### Docker Hub: 
-Docker Hub is een publiek register waar Docker-images kunnen worden gedeeld, opgeslagen en gedownload. Het bevat een breed scala aan officiële en door de gemeenschap onderhouden images, waardoor het gemakkelijk is om te beginnen met het bouwen van applicaties met behulp van bestaande resources.
-
-
-
-
-Deze belangrijke concepten vormen de basis van Docker en stellen ontwikkelaars in staat om efficiënter en effectiever te werken bij het ontwikkelen, testen en implementeren van applicaties.
-
-
-
+2. Install Docker using the following commands:
 
 
+
+`sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \`
+    curl \
+    gnupg-agent \
+    software-properties-common`
+
+3. Add Docker’s official GPG key:
+
+
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+4. Set up the stable repository:
+
+`sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"`
+
+5. Install Docker CE:
+
+bash
+Code kopiëren
+sudo apt-get update
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+Verify that Docker is installed correctly by running:
+
+bash
+Code kopiëren
+sudo docker run hello-world
+Docker Compose Installation
+1. Download the current stable release of Docker Compose:
+
+
+`sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+2. Apply executable permissions to the binary:
+
+`sudo chmod +x /usr/local/bin/docker-compose`
+
+Verify that Docker Compose is installed correctly by checking the version:
+
+
+`docker-compose --version`
+## Key Concepts
+### Dockerfile
+A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image. Using a Dockerfile is the best way to create a Docker image.
+
+Example Dockerfile:
+![Screenshot 2024-06-09 114136](https://github.com/AnthonyMohameducll/project/assets/113981169/d1998add-30fb-4d3f-ba13-ce7d46d72931)
+
+### Docker Image
+A Docker image is a lightweight, standalone, executable package that includes everything needed to run a piece of software, including the code, a runtime, libraries, environment variables, and configuration files.
+
+### Docker Container
+A Docker container is a runtime instance of a Docker image. Containers are isolated from each other and the host system. They provide a lightweight, portable, and consistent environment for applications to run.
+
+### Docker Compose
+Docker Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration.
+
+Example docker-compose.yml:
+
+yaml
+Code kopiëren
+version: '3'
+services:
+  web:
+    image: my-web-app
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/code
+    environment:
+      FLASK_ENV: development
+  redis:
+    image: "redis:alpine"
+## Important Commands
+### docker build
+Builds a Docker image from a Dockerfile.
+
+bash
+Code kopiëren
+docker build -t <image-name> .
+docker run
+Runs a Docker container from an image.
+
+bash
+Code kopiëren
+docker run -d -p 80:80 <image-name>
+docker ps
+Lists all running containers.
+
+bash
+Code kopiëren
+docker ps
+docker stop
+Stops a running container.
+
+bash
+Code kopiëren
+docker stop <container-id>
+docker rm
+Removes a stopped container.
+
+bash
+Code kopiëren
+docker rm <container-id>
+docker rmi
+Removes an image from the local storage.
+
+bash
+Code kopiëren
+docker rmi <image-name>
+docker-compose up
+Creates and starts containers defined in docker-compose.yml.
+
+bash
+Code kopiëren
+docker-compose up
+docker-compose down
+Stops and removes containers, networks, volumes, and images created by docker-compose up.
+
+bash
+Code kopiëren
+docker-compose down
+By following this guide, you should now have a basic understanding of Docker and how to get started with creating and managing Docker containers. For more advanced topics and detailed usage, refer to the official Docker documentation.
