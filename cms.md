@@ -51,10 +51,7 @@ Gebruik het commando docker-compose ps om te controleren of de containers correc
 Stap 4: Open je browser en navigeer naar WordPress
 Ga naar http://localhost:8080 in je webbrowser. Je zou de WordPress-installatiepagina moeten zien waar je de taal kunt selecteren.
 ![Screenshot 2024-06-09 181308](https://github.com/AnthonyMohameducll/project/assets/113981169/9030a7bf-2b2f-4ab2-ab07-d7dd7c8da371)
-![Screenshot 2024-06-09 181430](https://github.com/AnthonyMohameducll/project/assets/113981169/f64868bf-7527-4c91-b2ba-c926d2ca2105)
-![Screenshot 2024-06-09 181443](https://github.com/AnthonyMohameducll/project/assets/113981169/d4fc34c7-ee07-40cf-8675-63b7df073591)
-![Screenshot 2024-06-09 181459](https://github.com/AnthonyMohameducll/project/assets/113981169/29cfb1e9-ec3a-48c6-8c01-cb8af7dc6d3e)
-![Screenshot 2024-06-09 181908](https://github.com/AnthonyMohameducll/project/assets/113981169/a668fd9b-7977-4328-9f18-79f7b10f69fa)
+
 Stap 5: Voltooi de WordPress installatie
 Volg de instructies op de WordPress-installatiepagina. Voer de volgende informatie in:
 
@@ -64,13 +61,16 @@ Password: (gebruik een sterk wachtwoord)
 Your Email: (voer je e-mailadres in)
 
 Klik op "Install WordPress" om de installatie te voltooien.
+![Screenshot 2024-06-09 181430](https://github.com/AnthonyMohameducll/project/assets/113981169/f64868bf-7527-4c91-b2ba-c926d2ca2105)
+
+Na de installatie kun je inloggen met de gebruikersnaam en het wachtwoord die je hebt opgegeven.
+![Screenshot 2024-06-09 181443](https://github.com/AnthonyMohameducll/project/assets/113981169/d4fc34c7-ee07-40cf-8675-63b7df073591)
 
 Stap 6: Log in op WordPress
-Na de installatie kun je inloggen met de gebruikersnaam en het wachtwoord die je hebt opgegeven.
-
 
 Stap 7: WordPress Dashboard
 Na het inloggen zie je het WordPress-dashboard. Hier kun je beginnen met het aanpassen van je website.
+![Screenshot 2024-06-09 181459](https://github.com/AnthonyMohameducll/project/assets/113981169/29cfb1e9-ec3a-48c6-8c01-cb8af7dc6d3e)
 
 
 Stap 8: Maak een nieuwe pagina
@@ -82,6 +82,6 @@ Klik op "Publish" om de pagina live te zetten.
 
 Resultaat
 Na het publiceren van de pagina kun je deze bekijken op je website. Hier is een voorbeeld van hoe de pagina eruit kan zien.
-
+![Screenshot 2024-06-09 181908](https://github.com/AnthonyMohameducll/project/assets/113981169/a668fd9b-7977-4328-9f18-79f7b10f69fa)
 
 Door deze stappen te volgen, heb je een WordPress- en MySQL-applicatie opgezet en een persoonlijke pagina gemaakt met Docker Compose.
