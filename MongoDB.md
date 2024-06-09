@@ -136,6 +136,7 @@ Voer het volgende commando uit om een back-up te maken:
 `docker exec -t mongodb mongodump --out /data/db-backup --username root --password example --authenticationDatabase admin`
 
 ![Screenshot 2024-06-09 191312](https://github.com/AnthonyMohameducll/project/assets/113981169/04d8ffef-b5ef-40f8-8d63-6579439b13cf)
+
 Uitleg van het commando:
 
 docker exec -t mongodb: Voert een commando uit in de draaiende MongoDB-container genaamd mongodb.
@@ -152,11 +153,12 @@ Gebruik het docker cp commando om de back-up bestanden van de container naar je 
 `docker cp mongodb:/data/db-backup ~/mongo-backups`
 
 ![Screenshot 2024-06-09 191335](https://github.com/AnthonyMohameducll/project/assets/113981169/115876e4-3ce0-4ea8-bbd4-aa2845d8b85a)
+
 Uitleg van het commando:
 
 docker cp mongodb:/data/db-backup ~/mongo-backups: Kopieert de /data/db-backup directory uit de mongodb container naar de ~/mongo-backups directory op je host.
 
-Stap 4: Verifieer de back-up
+### Stap 4: Verifieer de back-up
 Controleer of de back-up bestanden correct zijn gekopieerd naar je host:
 
 `ls mongo-backups/db-backup`
@@ -168,19 +170,20 @@ Je zou de back-up bestanden moeten zien in de db-backup directory.
 Met deze stappen heb je geleerd hoe je een back-up kunt maken van je MongoDB-database die draait in een Docker-container. Dit proces zorgt ervoor dat je belangrijke data veilig wordt opgeslagen en kan worden hersteld in geval van verlies of corruptie.
 
 Met deze handleiding ben je in staat om eenvoudig en effectief back-ups te maken van je MongoDB-database, waardoor je data beter beschermd is tegen onverwachte problemen.
+
 # belangrijke commando's
 Databases Weergeven
 Om alle beschikbare databases op de MongoDB-server weer te geven, gebruik je het show dbs-commando.
+
 `show dbs`
 
 Een Database Gebruiken
 Om naar een specifieke database te schakelen, gebruik je het use <db>-commando. Vervang <db> door de naam van de database die je wilt gebruiken.
+
 `use mijnDatabase`
 
 Gegevens Opvragen
 Om gegevens uit een MongoDB-collectie te lezen, moet je de database opvragen. De meest voorkomende manier om gegevens in MongoDB op te vragen, is door de .find()-methode te gebruiken. Hier zijn enkele voorbeelden:
-
-
 
 `db.listingsAndReviews.find()`
 ### Documeten met Specifieke Criteria Vinden
@@ -189,40 +192,46 @@ Documenten waar de borough "Brooklyn" is:
 
 
 db.listingsAndReviews.find({borough: "Brooklyn"})
+
 Documenten waar de borough "Brooklyn" en de cuisine "Caribbean" is:
 
-
-
 `db.listingsAndReviews.find({borough: "Brooklyn", cuisine: "Caribbean"})`
+
 Documenten met de postcode "11231":
 
 `db.listingsAndReviews.find({zipcode: "11231"})`
+
 Documenten met Ingebedde Velden Vinden
 
 Documenten waar de postcode van het adres "11231" is:
+
 `db.listingsAndReviews.find({"address.zipcode": "11231"})`
 
 
 Documenten waar de restaurant_id groter is dan "50000000":
+
 `db.listingsAndReviews.find({restaurant_id: { $gt: "50000000" }})`
 
 
 Documenten waar de straat van het adres de letter "C" bevat:
+
 `db.listingsAndReviews.find({ "address.street": { $lte: "C" }})`
 
-### Documenten Sorteren
+## Documenten Sorteren
 
-Documenten waar de cuisine "Spanish" is, gesorteerd op naam in oplopende volgorde:
+**Documenten waar de cuisine "Spanish" is, gesorteerd op naam in oplopende volgorde:**
 
  `db.listingsAndReviews.find({cuisine: "Spanish"}).sort({name: 1})`
-Documenten waar de borough "Queens" is, gesorteerd op postcode van het adres in aflopende volgorde:
+
+**Documenten waar de borough "Queens" is, gesorteerd op postcode van het adres in aflopende volgorde:**
 
 `db.listingsAndReviews.find({borough: "Queens"}).sort({"address.zipcode": -1})`
-Specifieke Velden Projecteren
 
-Documenten waar de borough "Bronx" is, en alleen de naam en cuisine velden weergeven:
+### Specifieke Velden Projecteren
+
+**Documenten waar de borough "Bronx" is, en alleen de naam en cuisine velden weergeven:**
 
 `db.listingsAndReviews.find({borough: "Bronx"}, {name: 1, cuisine: 1})`
-Optionele Commando's
+
 
 Met deze commando's kun je efficiënt communiceren met en gegevens opvragen uit je MongoDB-databases.
