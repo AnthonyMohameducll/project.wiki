@@ -32,21 +32,60 @@ eden een intuïtieve gebruikersinterface waarmee gebruikers eenvoudig inhoud kun
 * Aanpassingslimieten: Hoewel thema's en plugins veel mogelijkheden bieden, kunnen sommige gebruikers beperkingen ondervinden bij het aanpassen van hun site precies naar hun wens.
 Samengevat biedt een CMS een toegankelijke en flexibele manier om digitale content te beheren, wat het een waardevolle tool maakt voor een breed scala aan gebruikers, van individuele bloggers tot grote bedrijven.
 
-## opstart instructies voor drubal
-1 maaak een dirtory aan.
+Stappenplan voor het opzetten van een WordPress en MySQL-applicatie met Docker Compose
+Hier is een gedetailleerd stappenplan op basis van de screenshots die je hebt verstrekt.
 
-`mkdir my-drupal-site`
+Stap 1: Maak een docker-compose.yml bestand
+Maak een nieuw bestand genaamd docker-compose.yml met de volgende inhoud:
+![Screenshot 2024-06-09 181308](https://github.com/AnthonyMohameducll/project/assets/113981169/9030a7bf-2b2f-4ab2-ab07-d7dd7c8da371)
+![Screenshot 2024-06-09 181430](https://github.com/AnthonyMohameducll/project/assets/113981169/f64868bf-7527-4c91-b2ba-c926d2ca2105)
+![Screenshot 2024-06-09 181443](https://github.com/AnthonyMohameducll/project/assets/113981169/d4fc34c7-ee07-40cf-8675-63b7df073591)
+![Screenshot 2024-06-09 181459](https://github.com/AnthonyMohameducll/project/assets/113981169/29cfb1e9-ec3a-48c6-8c01-cb8af7dc6d3e)
+![Screenshot 2024-06-09 181857](https://github.com/AnthonyMohameducll/project/assets/113981169/19e1de4d-6b5c-4181-b91a-8c62289ac220)
+![Screenshot 2024-06-09 181908](https://github.com/AnthonyMohameducll/project/assets/113981169/a668fd9b-7977-4328-9f18-79f7b10f69fa)
+![Screenshot 2024-06-09 170327](https://github.com/AnthonyMohameducll/project/assets/113981169/138182a7-b0c4-4197-a117-5e032cd48a83)
+![Screenshot 2024-06-09 180910](https://github.com/AnthonyMohameducll/project/assets/113981169/8780141c-47c1-46f5-9caf-0f168ce5fb5b)
 
-2 vervolgens maak een docker compose file aan voeg u commands in 
 
-`docker-compose.yml`
-> <img src="https://github.com/AnthonyMohameducll/project/assets/113981169/6b299894-7522-4707-8452-d04daa9393b5" width=50% height=50%>
-
-
-
-## drupal
-waarom heb ik gekozen eerst en vooral ik heb al ervaring met drupal en ik vond het zeeer ahandig om mee te werken
+![Screenshot 2024-06-09 180611](https://github.com/AnthonyMohameducll/project/assets/113981169/fc64df79-6593-487d-8d01-b3d1154c3ade)
+`docker-compose up -d`
+Dit zal de benodigde images downloaden, de containers maken en ze in de achtergrond starten.
 
 
-![Screenshot 2024-05-30 125203](https://github.com/AnthonyMohameducll/project/assets/113981169/2df99fd9-13db-4793-a3f3-55036174414d)
+Stap 3: Controleer de status van de containers
+Gebruik het commando docker-compose ps om te controleren of de containers correct draaien.
 
+Stap 4: Open je browser en navigeer naar WordPress
+Ga naar http://localhost:8080 in je webbrowser. Je zou de WordPress-installatiepagina moeten zien waar je de taal kunt selecteren.
+
+
+Stap 5: Voltooi de WordPress installatie
+Volg de instructies op de WordPress-installatiepagina. Voer de volgende informatie in:
+
+Site Title: anthony cv
+Username: anthony
+Password: (gebruik een sterk wachtwoord)
+Your Email: (voer je e-mailadres in)
+
+Klik op "Install WordPress" om de installatie te voltooien.
+
+Stap 6: Log in op WordPress
+Na de installatie kun je inloggen met de gebruikersnaam en het wachtwoord die je hebt opgegeven.
+
+
+Stap 7: WordPress Dashboard
+Na het inloggen zie je het WordPress-dashboard. Hier kun je beginnen met het aanpassen van je website.
+
+
+Stap 8: Maak een nieuwe pagina
+Maak een nieuwe pagina over jezelf op je WordPress-dashboard. Ga naar Pages > Add New en geef de pagina een titel zoals "Over Mij" of "Mijn CV". Voeg inhoud toe over jezelf, zoals je naam, achtergrond, vaardigheden, enz.
+
+
+Stap 9: Publiceer je pagina
+Klik op "Publish" om de pagina live te zetten.
+
+Resultaat
+Na het publiceren van de pagina kun je deze bekijken op je website. Hier is een voorbeeld van hoe de pagina eruit kan zien.
+
+
+Door deze stappen te volgen, heb je een WordPress- en MySQL-applicatie opgezet en een persoonlijke pagina gemaakt met Docker Compose.
