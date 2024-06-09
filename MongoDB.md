@@ -33,37 +33,16 @@ Voordat je begint, zorg ervoor dat Docker en Docker Compose geïnstalleerd zijn 
 
 ### Stap 2: Maak een projectdirectory
 Maak een nieuwe directory voor je project waarin je de Docker Compose configuratiebestanden zult plaatsen.
-![Screenshot 2024-06-09 184944](https://github.com/AnthonyMohameducll/project/assets/113981169/1eb73009-6664-4b7b-9a67-74600bbf76bd)
-![Screenshot 2024-06-09 185454](https://github.com/AnthonyMohameducll/project/assets/113981169/afaca524-6dd7-484c-b2ac-9c1dd8c5ef6b)
-![Screenshot 2024-06-09 185517](https://github.com/AnthonyMohameducll/project/assets/113981169/52b59964-0451-4cf2-8124-7ddd55a704c6)
-![Screenshot 2024-06-09 190138](https://github.com/AnthonyMohameducll/project/assets/113981169/0c2c95e4-3724-4006-aefb-f02a68328f8e)
-![Screenshot 2024-06-09 190204](https://github.com/AnthonyMohameducll/project/assets/113981169/c3e06b2b-57ca-421b-9093-864baca33241)
-![Screenshot 2024-06-09 190209](https://github.com/AnthonyMohameducll/project/assets/113981169/a7dec32f-0eaf-4157-ba5c-fc87155cd6a8)
-![Screenshot 2024-06-09 190215](https://github.com/AnthonyMohameducll/project/assets/113981169/2bf52c53-3a87-41bb-84db-b5aef43ebed3)
-![vakke 2](https://github.com/AnthonyMohameducll/project/assets/113981169/159ad1ea-1429-4ec4-8b25-21883ebf64f2)
-![Screenshot 2024-06-09 184733](https://github.com/AnthonyMohameducll/project/assets/113981169/3d14aefb-67e7-45b7-85a5-b19282fb9226)
-![Screenshot 2024-06-09 184912](https://github.com/AnthonyMohameducll/project/assets/113981169/99a0f9d8-8d40-4fe9-b19e-e4b5831dda92)
 
+
+![Screenshot 2024-06-09 184545](https://github.com/AnthonyMohameducll/project/assets/113981169/56445c42-3db0-4011-8838-7aeea30085e4)
 
 mkdir my-mongo-project
 cd my-mongo-project
 Stap 3: Maak een docker-compose.yml bestand
 In je projectdirectory, maak een bestand genaamd docker-compose.yml en open dit in je favoriete teksteditor. Voeg de volgende configuratie toe:
 
-yaml
-
-version: '3.8'
-services:
-  mongo:
-    image: mongo:latest
-    container_name: mongodb
-    ports:
-      - "27017:27017"
-    environment:
-      MONGO_INITDB_ROOT_USERNAME: root
-      MONGO_INITDB_ROOT_PASSWORD: example
-    volumes:
-      - mongo-data:/data/db
+![Screenshot 2024-06-09 184733](https://github.com/AnthonyMohameducll/project/assets/113981169/604b2205-863b-40c6-801f-bad85b9ba8bd)
 
 volumes:
   mongo-data:
@@ -77,6 +56,7 @@ ports: Forward de poort 27017 van de container naar de host.
 environment: Omgevingsvariabelen voor de MongoDB-initialisatie, zoals de root gebruikersnaam en wachtwoord.
 volumes: Mount een volume om de data persistent te houden.
 volumes: Definieert een named volume om de data op te slaan buiten de container.
+
 Stap 4: Start de MongoDB-service
 Om de MongoDB-service te starten, gebruik je het volgende commando in je projectdirectory:
 
@@ -84,14 +64,17 @@ Om de MongoDB-service te starten, gebruik je het volgende commando in je project
 
 docker-compose up -d
 Het -d flag zorgt ervoor dat de containers in de achtergrond draaien.
+![Screenshot 2024-06-09 184912](https://github.com/AnthonyMohameducll/project/assets/113981169/8dc9f154-b0c3-4f5b-b149-b4ced91d1615)
+
 
 ### Stap 5: Verifieer dat de MongoDB-service draait
 Je kunt controleren of de MongoDB-container draait met het volgende commando:
 
 
+
 docker ps
 Je zou een lijst moeten zien met draaiende containers, waaronder de MongoDB-container.
-
+![Screenshot 2024-06-09 184944](https://github.com/AnthonyMohameducll/project/assets/113981169/87190e55-f96b-490a-994f-f8a60a7844e1)
 ### Stap 6: Verbinden met MongoDB
 Nu kun je verbinden met je MongoDB-database. Dit kan vanuit een applicatie of met een tool zoals mongo shell, MongoDB Compass of een andere MongoDB client.
 
@@ -103,28 +86,31 @@ Optioneel: Stoppen en verwijderen van de MongoDB-container
 Om de MongoDB-container te stoppen, gebruik je:
 
 
-docker-compose down
-Dit stopt de container en verwijdert deze, maar de data zal bewaard blijven in het mongo-data volume.
-
 ### Conclusie
 Met deze stappen heb je een MongoDB-database opgezet via Docker Compose. Deze setup maakt het eenvoudig om MongoDB-containers te beheren en biedt een flexibele en herhaalbare manier om een database-omgeving te creëren.
-Handleiding: Back-up maken van je MongoDB-database met Docker
+
+# Handleiding: Back-up maken van je MongoDB-database met Docker
 Het maken van een back-up van je MongoDB-database is cruciaal om je data veilig te houden. Met Docker en Docker Compose kan dit eenvoudig worden uitgevoerd. Hieronder volgt een stapsgewijze handleiding:
 
 Stap 1: Maak een back-up directory
 Maak een directory aan op je host waar de back-up bestanden worden opgeslagen.
 
+
+
+![Screenshot 2024-06-09 191350](https://github.com/AnthonyMohameducll/project/assets/113981169/4614229b-5cf3-43e5-8ed0-337eabce239e)
+
 bash
 Code kopiëren
 mkdir -p ~/mongo-backups
+![Screenshot 2024-06-09 191239](https://github.com/AnthonyMohameducll/project/assets/113981169/755a507c-eac4-46ea-baf4-44825352197b)
 Stap 2: Gebruik het mongodump commando
 Het mongodump commando wordt gebruikt om een back-up te maken van de MongoDB-database. Dit commando kan worden uitgevoerd in een Docker-container die toegang heeft tot de MongoDB-service.
 
 Voer het volgende commando uit om een back-up te maken:
 
-bash
-Code kopiëren
-docker exec -t mongodb mongodump --out /data/db-backup --username root --password example --authenticationDatabase admin
+
+`docker exec -t mongodb mongodump --out /data/db-backup --username root --password example --authenticationDatabase admin`
+![Screenshot 2024-06-09 191312](https://github.com/AnthonyMohameducll/project/assets/113981169/04d8ffef-b5ef-40f8-8d63-6579439b13cf)
 Uitleg van het commando:
 
 docker exec -t mongodb: Voert een commando uit in de draaiende MongoDB-container genaamd mongodb.
@@ -134,35 +120,22 @@ mongodump --out /data/db-backup: Maakt een dump van de database en slaat deze op
 Stap 3: Kopieer de back-up naar de host
 Gebruik het docker cp commando om de back-up bestanden van de container naar je host over te brengen:
 
-bash
-Code kopiëren
-docker cp mongodb:/data/db-backup ~/mongo-backups
+`docker cp mongodb:/data/db-backup ~/mongo-backups`
+![Screenshot 2024-06-09 191335](https://github.com/AnthonyMohameducll/project/assets/113981169/115876e4-3ce0-4ea8-bbd4-aa2845d8b85a)
 Uitleg van het commando:
 
 docker cp mongodb:/data/db-backup ~/mongo-backups: Kopieert de /data/db-backup directory uit de mongodb container naar de ~/mongo-backups directory op je host.
 Stap 4: Verifieer de back-up
 Controleer of de back-up bestanden correct zijn gekopieerd naar je host:
 
-bash
-Code kopiëren
-ls ~/mongo-backups/db-backup
+
+`ls ~/mongo-backups/db-backup`
+
+![Screenshot 2024-06-09 191335](https://github.com/AnthonyMohameducll/project/assets/113981169/1935b180-0bbf-4f8d-ad27-24ab87a1af78)
+
 Je zou de back-up bestanden moeten zien in de db-backup directory.
 
-Optioneel: Automatiseren van back-ups met een cron job
-Je kunt het back-up proces automatiseren door een cron job te maken die het back-up commando periodiek uitvoert.
-
-Open de cron configuratie voor de huidige gebruiker:
-
-bash
-Code kopiëren
-crontab -e
-Voeg de volgende regel toe om dagelijks een back-up te maken om 2 uur 's nachts:
-
-bash
-Code kopiëren
-0 2 * * * docker exec -t mongodb mongodump --out /data/db-backup --username root --password example --authenticationDatabase admin && docker cp mongodb:/data/db-backup ~/mongo-backups
-Conclusie
-Met deze stappen heb je geleerd hoe je een back-up kunt maken van je MongoDB-database die draait in een Docker-container. Dit proces zorgt ervoor dat je belangrijke data veilig wordt opgeslagen en kan worden hersteld in geval van verlies of corruptie. Door het proces te automatiseren met een cron job, zorg je ervoor dat back-ups regelmatig en consistent worden gemaakt.
+Met deze stappen heb je geleerd hoe je een back-up kunt maken van je MongoDB-database die draait in een Docker-container. Dit proces zorgt ervoor dat je belangrijke data veilig wordt opgeslagen en kan worden hersteld in geval van verlies of corruptie.
 
 Met deze handleiding ben je in staat om eenvoudig en effectief back-ups te maken van je MongoDB-database, waardoor je data beter beschermd is tegen onverwachte problemen.
 # belangrijke commando's
