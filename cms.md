@@ -32,6 +32,9 @@ eden een intuïtieve gebruikersinterface waarmee gebruikers eenvoudig inhoud kun
 * Aanpassingslimieten: Hoewel thema's en plugins veel mogelijkheden bieden, kunnen sommige gebruikers beperkingen ondervinden bij het aanpassen van hun site precies naar hun wens.
 Samengevat biedt een CMS een toegankelijke en flexibele manier om digitale content te beheren, wat het een waardevolle tool maakt voor een breed scala aan gebruikers, van individuele bloggers tot grote bedrijven.
 
+# reden voor word press
+ik hyeb al ervaring met drupal maar op dan met een combinatie van lando en drupal ik wou dit eerst documenteren maar dit werd niet via docker compose gedaan dus wou ik een niewue cms leren kennen dit vandaar  wordpress.
+
 # Stappenplan voor het opzetten van een WordPress en MySQL-applicatie met Docker Compose
 
 
@@ -74,7 +77,7 @@ Na het inloggen zie je het WordPress-dashboard. Hier kun je beginnen met het aan
 
 
 Stap 8: Maak een nieuwe pagina
-Maak een nieuwe pagina over jezelf op je WordPress-dashboard. Ga naar Pages > Add New en geef de pagina een titel zoals "Over Mij" of "Mijn CV". Voeg inhoud toe over jezelf, zoals je naam, achtergrond, vaardigheden, enz.
+Maak een nieuwe pagina over jezelf op je WordPress-dashboard. Ga naar Pages > Add New en geef de pagina een titel zoals "Mijn CV". en maak toon u CV
 
 
 Stap 9: Publiceer je pagina
@@ -82,6 +85,7 @@ Klik op "Publish" om de pagina live te zetten.
 
 Resultaat
 Na het publiceren van de pagina kun je deze bekijken op je website. Hier is een voorbeeld van hoe de pagina eruit kan zien.
+
 ![Screenshot 2024-06-09 181908](https://github.com/AnthonyMohameducll/project/assets/113981169/a668fd9b-7977-4328-9f18-79f7b10f69fa)
 
 Door deze stappen te volgen, heb je een WordPress- en MySQL-applicatie opgezet en een persoonlijke pagina gemaakt met Docker Compose.
