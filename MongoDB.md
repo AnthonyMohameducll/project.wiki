@@ -161,11 +161,14 @@ docker cp mongodb:/data/db-backup ~/mongo-backups: Kopieert de /data/db-backup d
 ### Stap 4: Verifieer de back-up
 Controleer of de back-up bestanden correct zijn gekopieerd naar je host:
 
+
 `ls mongo-backups/db-backup`
 
 ![Screenshot 2024-06-09 191335](https://github.com/AnthonyMohameducll/project/assets/113981169/1935b180-0bbf-4f8d-ad27-24ab87a1af78)
 
 Je zou de back-up bestanden moeten zien in de db-backup directory.
+
+![Screenshot 2024-06-09 192047](https://github.com/AnthonyMohameducll/project/assets/113981169/4cb91818-874a-4497-a2a5-a494524b5299)
 
 Met deze stappen heb je geleerd hoe je een back-up kunt maken van je MongoDB-database die draait in een Docker-container. Dit proces zorgt ervoor dat je belangrijke data veilig wordt opgeslagen en kan worden hersteld in geval van verlies of corruptie.
 
