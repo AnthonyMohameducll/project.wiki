@@ -1,5 +1,14 @@
 # Docker Documentation
-Welcome to the Docker documentation! This guide will help you understand the fundamental concepts of Docker, provide installation instructions, and explain key Docker commands. Docker is a platform designed to make it easier to create, deploy, and run applications by using containers.
+Welkom bij de Docker-documentatie! Deze gids is ontworpen om je te helpen de fundamentele concepten van Docker te begrijpen, installatie-instructies te bieden en essentiële Docker-commando's uit te leggen. Docker is een platform dat speciaal is ontworpen om het eenvoudiger te maken om applicaties te creëren, te implementeren en uit te voeren door middel van containers.
+
+Containers bieden een gestandaardiseerde eenheid van software die code, runtime, systeemtools, systeeminstellingen en bibliotheken omvat. Dit zorgt ervoor dat jouw applicaties consistent en betrouwbaar draaien, ongeacht de omgeving waarin ze worden uitgevoerd.
+
+In deze documentatie vind je gedetailleerde informatie over:
+
+* Het installeren van Docker op verschillende besturingssystemen.
+* Het gebruik van Dockerfiles voor het bouwen van afbeeldingen.
+* Het beheren van Docker-afbeeldingen en containers.
+* Het gebruik van Docker Compose voor het beheren van multi-container applicaties.
 
 ## Table of Contents
 1. [Installation Instructions](https://github.com/AnthonyMohameducll/project/wiki/Docker-Documentation/_edit#installation-instructions)
@@ -20,7 +29,7 @@ Welcome to the Docker documentation! This guide will help you understand the fun
 
 ## Installation Instructions
 ### Docker Installation
-To install Docker on your system, got to:
+om te weten hoe je  docker intalleert ga naar:
 [instalation](https://github.com/AnthonyMohameducll/project/wiki/Installatie%E2%80%90instructies:)
 
 ## Key Concepts
@@ -28,34 +37,48 @@ To install Docker on your system, got to:
 A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image. Using a Dockerfile is the best way to create a Docker image.
 
 Example Dockerfile:
+
 ![Screenshot 2024-06-09 114136](https://github.com/AnthonyMohameducll/project/assets/113981169/d1998add-30fb-4d3f-ba13-ce7d46d72931)
 
 ### Docker Image
 A Docker image is a lightweight, standalone, executable package that includes everything needed to run a piece of software, including the code, a runtime, libraries, environment variables, and configuration files.
 
 ### Docker Container
-A Docker container is a runtime instance of a Docker image. Containers are isolated from each other and the host system. They provide a lightweight, portable, and consistent environment for applications to run.
+Een container is een standaard software-eenheid die code en al zijn afhankelijkheden bundelt, zodat de applicatie snel en betrouwbaar van de ene computeromgeving naar de andere draait. Een Docker-containerimage is een lichtgewicht, zelfstandig, uitvoerbaar softwarepakket dat alles bevat wat nodig is om een ​​applicatie uit te voeren: code, runtime, systeemtools, systeembibliotheken en instellingen.
+
+**Belangrijke kenmerken van Docker Containers:**
+
+* ** Isolatie:** Containers draaien geïsoleerd van elkaar en van het host-systeem, wat zorgt voor consistentie en voorkomt conflicten tussen verschillende softwarecomponenten.
+
+* **Portabiliteit:** Containers kunnen gemakkelijk worden verplaatst tussen verschillende omgevingen, zoals ontwikkel-, test- en productieomgevingen, zonder dat er veranderingen aan de code nodig zijn.
+
+* **Efficiëntie:** Containers delen de kernel van het host-besturingssysteem en draaien processen die minder resources gebruiken dan traditionele virtuele machines.
+
+* **Snelheid:** Containers kunnen snel worden gestart en gestopt, wat zorgt voor een snellere ontwikkel- en implementatiecyclus.
+
+* ** Consistentie:** Omdat alle benodigde componenten binnen de container aanwezig zijn, draait de applicatie op dezelfde manier, ongeacht de omgeving.
+
+Docker containers maken het eenvoudiger voor ontwikkelaars en systeembeheerders om applicaties te bouwen, te testen en te implementeren in elke omgeving, met als doel de betrouwbaarheid en schaalbaarheid van softwaretoepassingen te verbeteren.
+
+voorbeelden van container:
+![Screenshot 2024-06-09 163838](https://github.com/AnthonyMohameducll/project/assets/113981169/c48764ae-7a04-4bcc-9c66-76b7e7be187f)
 
 ### Docker Compose
-Docker Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration.
+Docker Compose is een tool voor het definiëren en uitvoeren van applicaties met meerdere containers. Het is de sleutel tot het ontsluiten van een gestroomlijnde en efficiënte ontwikkelings- en implementatie-ervaring.
+
+Compose vereenvoudigt de controle over uw gehele applicatiestack, waardoor u eenvoudig services, netwerken en volumes kunt beheren in één begrijpelijk YAML-configuratiebestand. Vervolgens maakt en start u met één enkele opdracht alle services vanuit uw configuratiebestand.
+
+Compose werkt in alle omgevingen; productie, staging, ontwikkeling, testen en CI-workflows. Het heeft ook opdrachten voor het beheren van de hele levenscyclus van uw applicatie:
+
+* Services starten, stoppen en opnieuw opbouwen
+* Bekijk de status van actieve services
+* Stream de loguitvoer van actieve services
+* Voer een eenmalige opdracht uit op een service
 
 Example docker-compose.yml:
 
-yaml
-Code kopiëren
-version: '3'
-services:
-  web:
-    image: my-web-app
-    build: .
-    ports:
-      - "5000:5000"
-    volumes:
-      - .:/code
-    environment:
-      FLASK_ENV: development
-  redis:
-    image: "redis:alpine"
+![Screenshot 2024-06-09 165023](https://github.com/AnthonyMohameducll/project/assets/113981169/eb8bc41a-1a45-4d05-8bd4-b1fb8a9ba006)
+
 # alle belangrijke commando's
 * docker run: Start een nieuwe container van een image.
 * docker build: Bouwt een nieuwe image van een Dockerfile.
@@ -115,8 +138,10 @@ CONTAINER ID: Unieke identifier van de container.
 1. > NAMES: De naam van de container.
 1. > Voorbeeld van standaarduitvoer:
 
+![Screenshot 2024-06-09 170302](https://github.com/AnthonyMohameducll/project/assets/113981169/a3fae818-7cb0-480b-8af9-048bdfa62b4b)
 
-et het docker ps commando kun je dus eenvoudig de status en details van je containers beheren en monitoren, wat essentieel is voor het effectief gebruik van Docker in een ontwikkel- of productiesetting.
+
+het docker ps commando kun je dus eenvoudig de status en details van je containers beheren en monitoren, wat essentieel is voor het effectief gebruik van Docker in een ontwikkel- of productiesetting.
 
 # docker images
 Het docker images commando wordt gebruikt om een lijst van alle lokaal opgeslagen Docker images weer te geven. Dit commando geeft informatie over de images die op het lokale systeem beschikbaar zijn, zoals de repository naam, tags, image ID, en grootte.
@@ -137,9 +162,11 @@ De uitvoer van docker images bevat meestal de volgende kolommen:
 * > CREATED: Hoe lang geleden de image is gemaakt.
 * > SIZE: De grootte van de image.
 
+![Screenshot 2024-06-09 170327](https://github.com/AnthonyMohameducll/project/assets/113981169/51dc3403-80ce-46b1-9888-2d9e626f8d2a)
+
 Met het docker images commando kun je eenvoudig zien welke images lokaal beschikbaar zijn, inclusief details zoals hun grootte en hoe lang geleden ze zijn gemaakt. Dit is essentieel voor het beheren van je Docker omgeving en het efficiënt gebruiken van opslagruimte door overtollige images te identificeren en te verwijderen.
 
-compose  en  extra fotos
+
 
 
 
