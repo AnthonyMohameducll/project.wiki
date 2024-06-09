@@ -114,50 +114,52 @@ Om de MongoDB-container te stoppen, gebruik je:
 `docker compose down`
 
 
-### Conclusie
+
 Met deze stappen heb je een MongoDB-database opgezet via Docker Compose. Deze setup maakt het eenvoudig om MongoDB-containers te beheren en biedt een flexibele en herhaalbare manier om een database-omgeving te creëren.
 
 # Handleiding: Back-up maken van je MongoDB-database met Docker
 Het maken van een back-up van je MongoDB-database is cruciaal om je data veilig te houden. Met Docker en Docker Compose kan dit eenvoudig worden uitgevoerd. Hieronder volgt een stapsgewijze handleiding:
 
-Stap 1: Maak een back-up directory
+### Stap 1: Maak een back-up directory
 Maak een directory aan op je host waar de back-up bestanden worden opgeslagen.
 
+`mkdir mongo-backups`
 
-
-![Screenshot 2024-06-09 191350](https://github.com/AnthonyMohameducll/project/assets/113981169/4614229b-5cf3-43e5-8ed0-337eabce239e)
-
-bash
-Code kopiëren
-mkdir -p ~/mongo-backups
 ![Screenshot 2024-06-09 191239](https://github.com/AnthonyMohameducll/project/assets/113981169/755a507c-eac4-46ea-baf4-44825352197b)
-Stap 2: Gebruik het mongodump commando
+
+### Stap 2: Gebruik het mongodump commando
 Het mongodump commando wordt gebruikt om een back-up te maken van de MongoDB-database. Dit commando kan worden uitgevoerd in een Docker-container die toegang heeft tot de MongoDB-service.
 
 Voer het volgende commando uit om een back-up te maken:
 
 
 `docker exec -t mongodb mongodump --out /data/db-backup --username root --password example --authenticationDatabase admin`
+
 ![Screenshot 2024-06-09 191312](https://github.com/AnthonyMohameducll/project/assets/113981169/04d8ffef-b5ef-40f8-8d63-6579439b13cf)
 Uitleg van het commando:
 
 docker exec -t mongodb: Voert een commando uit in de draaiende MongoDB-container genaamd mongodb.
+
 mongodump --out /data/db-backup: Maakt een dump van de database en slaat deze op in de /data/db-backup directory binnen de container.
+
 --username root --password example: Gebruikt de opgegeven gebruikersnaam en wachtwoord voor authenticatie.
+
 --authenticationDatabase admin: Geeft aan welke database moet worden gebruikt voor authenticatie (meestal admin).
-Stap 3: Kopieer de back-up naar de host
+
+### Stap 3: Kopieer de back-up naar de host
 Gebruik het docker cp commando om de back-up bestanden van de container naar je host over te brengen:
 
 `docker cp mongodb:/data/db-backup ~/mongo-backups`
+
 ![Screenshot 2024-06-09 191335](https://github.com/AnthonyMohameducll/project/assets/113981169/115876e4-3ce0-4ea8-bbd4-aa2845d8b85a)
 Uitleg van het commando:
 
 docker cp mongodb:/data/db-backup ~/mongo-backups: Kopieert de /data/db-backup directory uit de mongodb container naar de ~/mongo-backups directory op je host.
+
 Stap 4: Verifieer de back-up
 Controleer of de back-up bestanden correct zijn gekopieerd naar je host:
 
-
-`ls ~/mongo-backups/db-backup`
+`ls mongo-backups/db-backup`
 
 ![Screenshot 2024-06-09 191335](https://github.com/AnthonyMohameducll/project/assets/113981169/1935b180-0bbf-4f8d-ad27-24ab87a1af78)
 
